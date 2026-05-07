@@ -1,0 +1,44 @@
+{
+  "name": "抖音蓝紫风-微软雅黑",
+  "dataColors": ["#6B5B9B", "#4B3B7B", "#9B8BCB", "#4A90E2", "#C5B8E8", "#FF6B6B"],
+  "background": "#F8F9FA",
+  "foreground": "#4B3B7B",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Microsoft YaHei",
+      "color": "#4B3B7B"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Microsoft YaHei",
+      "color": "#4B3B7B"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Microsoft YaHei",
+      "color": "#6B5B9B"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Microsoft YaHei",
+      "color": "#6B5B9B"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "fontFamily": "Microsoft YaHei",
+          "fontSize": 14,
+          "color": "#4B3B7B"
+        }],
+        "label": [{
+          "fontFamily": "Microsoft YaHei",
+          "fontSize": 10,
+          "color": "#6B5B9B"
+        }]
+      }
+    }
+  }
+}
